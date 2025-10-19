@@ -1,0 +1,28 @@
+NumberOfServers
+3
+
+StoppingNumber
+100
+
+StoppingCriteria
+1
+
+SelectionMethod
+3
+
+InterarrivalDistribution
+1, 0.25
+2, 0.50
+3, 0.25
+
+ServiceDistribution_Server1
+5, 0.3
+6, 0.7
+
+ServiceDistribution_Server2
+4, 0.4
+7, 0.6
+
+ServiceDistribution_Server3
+8, 0.5
+10, 0.5
